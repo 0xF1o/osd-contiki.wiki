@@ -16,7 +16,7 @@
 * demo setup on a [different channel](http://osdwiki.open-entry.com/doku.php/de:tutorials:kanaele)
 
 ## Testing
-The standard [OpenTrigger](https://opentrigger.com) setup does not do ipv6 routing, if you dont want to set it up you can expose a button to the ipv4 network with socat.
+The standard [OpenTrigger](https://opentrigger.com) setup does not do/need ipv6 routing, if you dont want to set it up you can expose a button to the ipv4 network with socat.
 ```sh
 socat UDP4-LISTEN:5683,fork UDP6:[aaaa::221:2eff:ff00:5caf]:5683
 ```
