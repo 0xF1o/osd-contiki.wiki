@@ -23,3 +23,5 @@ and use tools like [Copper (Cu)](https://addons.mozilla.org/de/firefox/addon/cop
 
 ## Related
 * [Build container (Docker)](https://github.com/piccaso/docker-opentrigger-osd-contiki-buildenv/wiki)
+* [OpenTrigger.com](http://opentrigger.com/)  
+* [OpenTrigger Gitbook](https://acolono.gitbooks.io/opentrigger/content/)  
