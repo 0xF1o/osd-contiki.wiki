@@ -6,7 +6,8 @@
 * radio always on  
 
 ### [rgb-blink-rebase-2017-02-11](https://github.com/piccaso/osd-contiki/tree/rgb-blink-rebase-2017-02-11)
-* rebased on 11.02.2017
+* [rgb-blink](https://github.com/piccaso/osd-contiki/tree/rgb-blink) rebased on newer master (11.02.2017)
+* /s/led: blink mode
 
 ## Old Branches
 ### [demopi](https://github.com/piccaso/osd-contiki/tree/demopi) : [osd](https://github.com/piccaso/osd-contiki/tree/osd)
