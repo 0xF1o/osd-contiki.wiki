@@ -9,6 +9,10 @@
 * [rgb-blink](https://github.com/piccaso/osd-contiki/tree/rgb-blink) rebased on newer master (11.02.2017)
 * /s/led: blink mode
 
+### [hoax-buzzer](https://github.com/piccaso/osd-contiki/tree/hoax-buzzer)
+* setup for [HoaxBuzzer](https://github.com/piccaso/HoaxBuzzer)
+* /s/led: use all leds if led == -1
+
 ### [feature/powersave](https://github.com/piccaso/osd-contiki/tree/feature/powersave) : [rgb-blink-rebase-2017-02-11](https://github.com/piccaso/osd-contiki/tree/rgb-blink-rebase-2017-02-11)
 * go to low power mode after some time - **DEFUNCT/WIP**!
 
